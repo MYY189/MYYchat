@@ -240,9 +240,3 @@ After the email code (also Google and QR sign-in), the app shows "Confirm your n
 The email code and phone code screens use a six-box `OtpField` (`components/OtpField.tsx`): one invisible real input sits over the boxes, so typing, pasting, SMS/email autofill and screen readers work like a normal field. It shows a caret, a red shake on a wrong code, a masked email, a resend countdown and a "never share this code" note. The code email is now an HTML message (`accounts/templates/accounts/otp_email.html`) with the code in its subject and a plain-text fallback; the SMS text is unchanged so existing parsers keep working.
 
 The code email (V3.21) is a table-based HTML message that works in Gmail, Outlook and Apple Mail: CSS-only logo (no images to block), preheader preview text, a large monospaced code, a "never share" notice, request time and IP, dark-mode colours and a phone layout. Previews: `docs/otp-email-light.png` and `docs/otp-email-dark.png`. Plain-text fallback included.
-#   m y y c h a t 
- 
- #   m y y c h a t 
- 
-
-
