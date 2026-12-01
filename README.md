@@ -1,4 +1,4 @@
-# MYY
+# MYYCHAT
 
 WhatsApp-style messaging and calling SaaS. React + Django (Channels) + PostgreSQL + Redis + WebRTC.
 
